@@ -43,13 +43,6 @@ export type Dispatch = {
     ignoredBy: string;
     sources: Source[];
   };
-  youShouldKnow: {
-    insight: string;
-    threadUrl: string;
-  };
-  showerThought: {
-    quote: string;
-  };
   wordleWord: {
     word: string;
     definition: string;

@@ -117,15 +117,6 @@ const dispatch: Dispatch = {
       { name: "DoD press release" },
     ],
   },
-  youShouldKnow: {
-    insight:
-      "When you book a hotel and the price drops after you've already paid, you can almost always rebook the lower rate and request a refund of the difference — most chains have written policies allowing it, but only if you ask.",
-    threadUrl: "https://www.reddit.com/r/YouShouldKnow/",
-  },
-  showerThought: {
-    quote:
-      "Every adult is just a kid who got tired of waiting for someone to tell them what to do.",
-  },
   wordleWord: {
     word: "SOOTH",
     definition: "Truth; reality. Archaic but still alive in 'soothsayer' and 'in sooth.'",

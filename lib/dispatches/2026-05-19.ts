@@ -176,15 +176,6 @@ const dispatch: Dispatch = {
       },
     ],
   },
-  youShouldKnow: {
-    insight:
-      "If you lock yourself out of your car, skip the tennis-ball-and-coat-hanger folklore — both are mostly internet myth. Most newer key fobs hide a manual key blade inside the fob itself (look for a small slide release), and nearly every automaker offers free roadside lockout assistance for the first few years of ownership. Call the manufacturer's app or 1-800 line before calling a locksmith.",
-    threadUrl: "https://www.reddit.com/r/YouShouldKnow/top/?t=week",
-  },
-  showerThought: {
-    quote:
-      "The library is the only building where it's socially acceptable to fall asleep at someone else's desk.",
-  },
   wordleWord: {
     word: "INURE",
     definition:

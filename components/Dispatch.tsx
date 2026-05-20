@@ -8,8 +8,6 @@ import SlowBurn from "./sections/SlowBurn";
 import FollowTheMoney from "./sections/FollowTheMoney";
 import TheNumber from "./sections/TheNumber";
 import BlindSpot from "./sections/BlindSpot";
-import YouShouldKnow from "./sections/YouShouldKnow";
-import ShowerThought from "./sections/ShowerThought";
 import WordleWord from "./sections/WordleWord";
 import Shortcut from "./sections/Shortcut";
 import Artist from "./sections/Artist";
@@ -53,12 +51,6 @@ export default function Dispatch({ dispatch }: { dispatch: DispatchType }) {
 
       <SectionHeader icon="🔭" title="Blind Spot" />
       <BlindSpot data={dispatch.blindSpot} />
-
-      <SectionHeader icon="📌" title="You Should Know" />
-      <YouShouldKnow data={dispatch.youShouldKnow} />
-
-      <SectionHeader icon="🚿" title="Shower Thought of the Week" />
-      <ShowerThought data={dispatch.showerThought} />
 
       <SectionHeader icon="🔤" title="The Wordle Word" />
       <WordleWord data={dispatch.wordleWord} />

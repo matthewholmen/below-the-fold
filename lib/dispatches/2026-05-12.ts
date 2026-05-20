@@ -117,15 +117,6 @@ const dispatch: Dispatch = {
       { name: "Vermont Public" },
     ],
   },
-  youShouldKnow: {
-    insight:
-      "If you're trying to remove a stripped screw, place a thick rubber band flat over the screw head before inserting the screwdriver. The rubber fills the stripped grooves and gives the bit enough purchase to back the screw out.",
-    threadUrl: "https://www.reddit.com/r/YouShouldKnow/",
-  },
-  showerThought: {
-    quote:
-      "Your future self is the only person who has to live with every decision you've ever made and also wasn't consulted on any of them.",
-  },
   wordleWord: {
     word: "GLEBE",
     definition: "A piece of land belonging to a parish church and providing income for its priest.",
